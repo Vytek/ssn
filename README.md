@@ -9,5 +9,10 @@ Simple Secure Networking library
 - [kem](https://pkg.go.dev/filippo.io/mlkem768/xwing) - Hybrid KEM PQC
 - [flatbuffer](https://flatbuffers.dev/) - Serialization
 
+## Tests
+
+- https://github.com/Vytek/MayaVerseGolang
+- https://github.com/Vytek/SeaWarfareSimulatorServer
+
 ## Initial influence
 Deeply influenced by: https://github.com/Onyz107/onynet
